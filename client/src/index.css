@@ -1,0 +1,75 @@
+/* ===== Colors ===== */
+:root{--paper:#f7f3ea;--ink:#1d2a2f;--sea:#1f5f6b;--mark:#ffe27a;--line:#d9d2c0;--bad:#a63d2f;--ok:#2f7a4d}
+
+/* ===== Base ===== */
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Figtree,sans-serif}
+h1,h2,.page{font-family:Newsreader,serif}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+
+/* ===== Tabs ===== */
+nav{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-bottom:16px;flex-wrap:wrap}
+nav button{background:none;border:0;padding:10px 14px;font:600 15px Figtree;cursor:pointer;color:var(--ink)}
+nav button.on{background:var(--ink);color:var(--paper)}
+
+/* ===== Buttons ===== */
+button.pri{background:var(--sea);color:#fff;border:0;padding:9px 14px;border-radius:4px;font:600 14px Figtree;cursor:pointer}
+button.sec{background:none;border:1px solid var(--ink);padding:8px 12px;border-radius:4px;cursor:pointer;font:14px Figtree}
+button:disabled{opacity:.5}
+button:focus-visible,select:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+
+/* ===== Book page (UPDATED: smaller font, smaller padding, clean paragraphs) ===== */
+.page{font-size:18px;line-height:1.7;background:#fffdf7;border:1px solid var(--line);padding:14px 16px;max-width:68ch;margin:0 auto}
+.page p{margin:0 0 .9em}
+
+/* ===== Panels, rows, lists ===== */
+.panel{border-left:4px solid var(--sea);background:#fffdf7;padding:12px 16px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.banner{background:var(--mark);padding:10px 14px;margin-bottom:12px}
+.item{border-bottom:1px solid var(--line);padding:10px 0}
+.muted{color:#5b676b;font-size:14px}
+
+/* ===== Quiz ===== */
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border:1px solid var(--ink);background:#fffdf7;border-radius:4px;font:16px Figtree;cursor:pointer}
+.opt.ok{background:#d7efdf;border-color:var(--ok)}
+.opt.no{background:#f4d9d4;border-color:var(--bad)}
+
+/* ===== Dashboard ===== */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat b{display:block;font:600 32px Newsreader,serif}
+.bars{display:flex;gap:8px;align-items:flex-end;height:90px}
+.bars div{flex:1;background:var(--sea);min-height:3px}
+
+
+
+
+
+
+
+
+
+
+
+
+/* :root{--paper:#f7f3ea;--ink:#1d2a2f;--sea:#1f5f6b;--mark:#ffe27a;--line:#d9d2c0;--bad:#a63d2f;--ok:#2f7a4d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Figtree,sans-serif}
+h1,h2,.page{font-family:Newsreader,serif}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+nav{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-bottom:16px;flex-wrap:wrap}
+nav button{background:none;border:0;padding:10px 14px;font:600 15px Figtree;cursor:pointer;color:var(--ink)}
+nav button.on{background:var(--ink);color:var(--paper)}
+button.pri{background:var(--sea);color:#fff;border:0;padding:9px 14px;border-radius:4px;font:600 14px Figtree;cursor:pointer}
+button.sec{background:none;border:1px solid var(--ink);padding:8px 12px;border-radius:4px;cursor:pointer;font:14px Figtree}
+button:disabled{opacity:.5}button:focus-visible,select:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+/* .page{font-size:20px;line-height:1.75;white-space:pre-wrap;background:#fffdf7;border:1px solid var(--line);padding:20px;min-height:50vh} */
+/* .page{font-size:18px;line-height:1.7;background:#fffdf7;border:1px solid var(--line);padding:14px 16px;max-width:68ch;margin:0 auto} */
+/* .page p{margin:0 0 .9em}
+.panel{border-left:4px solid var(--sea);background:#fffdf7;padding:12px 16px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.banner{background:var(--mark);padding:10px 14px;margin-bottom:12px}
+.item{border-bottom:1px solid var(--line);padding:10px 0}.muted{color:#5b676b;font-size:14px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border:1px solid var(--ink);background:#fffdf7;border-radius:4px;font:16px Figtree;cursor:pointer}
+.opt.ok{background:#d7efdf;border-color:var(--ok)}.opt.no{background:#f4d9d4;border-color:var(--bad)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.stat b{display:block;font:600 32px Newsreader,serif}
+.bars{display:flex;gap:8px;align-items:flex-end;height:90px}.bars div{flex:1;background:var(--sea);min-height:3px} */ */

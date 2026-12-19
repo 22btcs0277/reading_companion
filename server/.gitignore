@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Secrets: never push these
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Logs and system files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
