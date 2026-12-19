@@ -93,6 +93,7 @@ app.use(cors(), express.json());
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 60e6 } });
 const wrap = fn => (req, res) => fn(req, res).catch(e => res.status(500).json({ error: e.message }));
 
+app.get('/health', (_, res) => res.json({ ok: true }));
 // ---------- Books ----------
 // Upload a PDF and store its text page by page
 app.post('/api/books', upload.single('file'), wrap(async (req, res) => {
