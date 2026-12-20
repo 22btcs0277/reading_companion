@@ -11,7 +11,8 @@ const aiHeaders = () => {
   try { s = JSON.parse(localStorage.getItem('ai') || '{}'); } catch { /* ignore bad data */ }
   return s.key ? { 'x-ai-provider': s.provider || 'gemini', 'x-ai-key': s.key, 'x-ai-model': s.model || '' } : {};
 };
-const BASE = import.meta.env.VITE_API_URL || '';
+const BASE = "https://reading-companion-2.onrender.com"
+// const BASE = import.meta.env.VITE_API_URL || 'https://reading-companion-2.onrender.com';
 const api = (url, opts = {}) => fetch(BASE +'/api' + url, { ...opts, headers: { ...aiHeaders(), ...(opts.headers || {}) } })
   .then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.error); return j; });
 const post = (url, body) => api(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
